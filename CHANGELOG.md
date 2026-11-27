@@ -4,6 +4,12 @@ All notable changes to Manabloom are recorded here. The format follows
 [Keep a Changelog](https://keepachangelog.com/en/1.1.0/), and versions follow
 [Semantic Versioning](https://semver.org/).
 
+## [Unreleased]
+
+### Added
+
+- Your season is shared with Homeland and Shan'do, so all three agree: the calendar's, or the one you set with `/manabloom season`. Each of them can switch it off.
+
 ## [1.2.1] - 2026-11-20
 
 ### Fixed

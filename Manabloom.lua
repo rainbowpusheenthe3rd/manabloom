@@ -177,6 +177,14 @@ end
 
 ns.Colour, ns.Season = Colour, Season
 
+-- The season for the other addons (Homeland's wreath, Shan'do's lines), so all three agree (27 Nov 2026): the one you
+-- set (/manabloom season) or the calendar's. Not Innervate's brief spring or a turning in progress: those are
+-- Manabloom's own moments. Nil before Manabloom has loaded its settings.
+function ManabloomSeason()
+    if not db then return nil end
+    return db.season or SEASONS[tonumber(date("%m"))]
+end
+
 -- a small oak leaf in the efficiency colour, for the tooltip line and chat (an inline texture, tinted)
 function ns.Leaf(t, size)
     local r, g, b = Colour(t)

@@ -328,5 +328,10 @@ check(shows(1) == "priest_2/priest_1", "a priest's third step: flame north, cand
 for _ = 1, 3 do cast(8921) end
 check(shows(1) == "priest_3/priest_3", "and the top: two haloes")
 now = now + 9; run()
+-- the season shared with Homeland and Shan'do: the calendar's, or the one you set
+SlashCmdList.MANABLOOM("season auto"); month = "11"; check(ManabloomSeason() == "autumn", "shared: November is autumn")
+month = "1"; check(ManabloomSeason() == "winter", "shared: January is winter")
+SlashCmdList.MANABLOOM("season spring"); check(ManabloomSeason() == "spring", "shared: the season you set")
+SlashCmdList.MANABLOOM("season auto")
 UnitClass = nil
 return ok
